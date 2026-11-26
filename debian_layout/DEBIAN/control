@@ -4,5 +4,5 @@ Section: utils
 Priority: optional
 Architecture: all
 Maintainer: Sascha Friederichs <sascha_friederichs@web.de>
-Depends: python3, python3-pip, libgl1, libglib2.0-0
+Depends: python3, python3-pip, python3-pyside6.qtcore, python3-pyside6.qtgui, python3-pyside6.qtwidgets, python3-pandas, python3-numpy, python3-requests, python3-bs4, python3-lxml, python3-peewee, python3-platformdirs, python3-pytz, python3-frozendict, python3-websockets, python3-protobuf
 Description: Fundamental analysis tool developed in Python3 uses PySide6 and yFinance.
